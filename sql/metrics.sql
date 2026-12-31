@@ -1,5 +1,4 @@
-CREATE OR REPLACE VIEW metrics_minute AS
-SELECT
+CREATE OR REPLACE VIEW metrics_minute AS SELECT
   sensor_id,
   date_trunc('minute', ts::timestamp)            AS minute,
   round(avg(pm2_5)::numeric, 2)       AS pm2_5_moyen,
