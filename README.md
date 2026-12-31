@@ -1,5 +1,9 @@
 # air_detection — Plateforme DataOps / MLOps Qualité de l'Air
 
+> **Travail de groupe** réalisé dans le cadre du module *DataOps & MLOps* (Master Intelligence Artificielle Embarquée — MIAE) par :
+> - **Ibrahim El-Lotfi**
+> - **Ayyoub Boufoul**
+
 Plateforme complète de surveillance de la qualité de l'air basée sur **Kafka**, **PostgreSQL**, **Apache Airflow**, **MLflow** et **FastAPI**.
 
 ## Architecture
